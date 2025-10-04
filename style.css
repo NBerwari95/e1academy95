@@ -1,0 +1,146 @@
+/* General Setup and Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+/* Header and Navigation */
+header {
+    background: #007bff; /* Academy Primary Color (Blue) */
+    color: white;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ffd700; /* Gold/Yellow on hover */
+}
+
+/* Sections Styling */
+section {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: #007bff;
+}
+
+/* Hero Section */
+#hero {
+    background: #e9ecef; 
+    padding: 100px 5%;
+}
+
+.hero-content h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+    color: #0056b3;
+}
+
+.hero-content p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #28a745; /* Green Call to Action button */
+    color: white;
+    padding: 10px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background: #218838;
+}
+
+/* Courses Section (Uses Flexbox for easy layout) */
+#courses {
+    background: white;
+}
+
+.course-list {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap; /* يسمح للعناصر بالنزول لسطر جديد عند ضيق الشاشة */
+    margin-top: 30px;
+}
+
+.course-item {
+    background: #f8f9fa;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    width: 30%; 
+    margin: 10px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.course-item h3 {
+    color: #007bff;
+    margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9em;
+}
+
+/* 📱 استعلام الوسائط (Media Query) لضمان التجاوب على شاشات الجوال (768 بكسل وأصغر) */
+@media (max-width: 768px) {
+    header {
+        /* يجعل عناصر الرأس تظهر عمودياً (الشعار ثم الروابط) */
+        flex-direction: column; 
+    }
+
+    nav {
+        margin-top: 10px;
+    }
+    
+    nav a {
+        /* يجعل الروابط تظهر فوق بعضها البعض */
+        display: block; 
+        margin: 5px 0;
+    }
+
+    /* تغيير عرض بطاقات الدورات لتشغل معظم عرض الشاشة (90%) */
+    .course-item {
+        width: 90%; 
+    }
+
+    .hero-content h1 {
+        font-size: 2em; /* تصغير حجم الخط ليتناسب مع شاشة الجوال */
+    }
+}
